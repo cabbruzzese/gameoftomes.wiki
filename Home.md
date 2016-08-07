@@ -58,4 +58,4 @@ Below you’ll see a list of features. Anything marked in plain text is complete
  
 ## Installation
 To install, download the latest zip file, extract to your base hexen 2 directory (example: C:\Hexen II\), and start the game with the command -game gameoftomes
-Download latest: [Version 1.0](http://zeliepa.net/misc/gameoftomes/gameoftomes_v1_0.zip)
+Download latest: [Version 1.1](http://zeliepa.net/misc/gameoftomes/gameoftomes_v1_1.zip)
