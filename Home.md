@@ -1,6 +1,6 @@
 ![Game of Tomes](https://i0.wp.com/qexpo2016.com/wp-content/uploads/2016/07/throneswords.png?w=654&ssl=1)
 ### A modification for Hexen II  
-*Current Release 1.0*
+*Current Release 1.1*
 
 ## Description
 This mod started with a question? “What if I WANT to fight the monsters?”  
@@ -15,7 +15,7 @@ Below you’ll see a list of features. Anything marked in plain text is complete
  
 ## Features
 ### General:
-* Damage based to player stats
+* Damage based on player stats
 * Removed level caps
 * Increased stats when leveling
 * Fill mana and health on new level
@@ -25,10 +25,15 @@ Below you’ll see a list of features. Anything marked in plain text is complete
 * Respawning monsters (for level grinding)
 * Random item drop improvements (for restocking)
 * Rewrote XP system!
-* Needed XP is currentl level * 1000
+* Needed XP is currently level * 1000
 * XP meter resets with level to make it easier to track progress
-* Various XP fixes and updates
-* Monster respawn fixes and updates
+* Various XP fixes and updates (v1.0)
+* Monster respawn fixes and updates (v1.0)
+* Force Cube and Precache crash fixes (v1.1)
+* Monsters now spawn with a randomized monster buff types! (v1.1)
+* Monster buff types are: Normal, Large, Spectre, Ghost, and Leader
+* Buffed monsters give more XP and are more dangerous
+* Respawned monsters have higher chance of becoming buffed
 
 ### Paladin:
 * Advanced brawling attacks (charge, uppercut)
