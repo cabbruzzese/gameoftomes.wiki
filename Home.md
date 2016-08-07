@@ -1,4 +1,3 @@
-# Game of Tomes  
 ![Game of Tomes](https://i0.wp.com/qexpo2016.com/wp-content/uploads/2016/07/throneswords.png?w=654&ssl=1)
 ### A modification for Hexen II  
 *Current Release 1.0*
