@@ -1,6 +1,6 @@
 # Game of Tomes  
-## A modification for Hexen II  
-### Current Release 1.0
+### A modification for Hexen II  
+*Current Release 1.0*
 
 ## Description
 This mod started with a question? “What if I WANT to fight the monsters?”  
