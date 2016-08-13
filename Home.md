@@ -34,6 +34,8 @@ Below you’ll see a list of features. Anything marked in plain text is complete
 * Monster buff types are: Normal, Large, Spectre, Ghost, and Leader
 * Buffed monsters give more XP and are more dangerous
 * Respawned monsters have higher chance of becoming buffed
+* Added whip sound
+* Added mana bonus when gaining levels depending on Int score (keeps int relevant at higher levels)
 
 ### Paladin:
 * Advanced brawling attacks (charge, uppercut)
@@ -54,13 +56,15 @@ Below you’ll see a list of features. Anything marked in plain text is complete
 * Added Shocking grasp spell
 * Replaced rapid fire bones with explosive bones.
 * Added summoning attack.
+* Balanced shocking grasp damage and size of cone
 
 ### Assassin:
 * Whip attack (offhand for all weapons)
 * Charge up ethereal crossbow
 * Doesn’t take fall damage
 * Updated backstab logic to use dexterity stat
+* Added whip sound
  
 ## Installation
 To install, download the latest zip file, extract to your base hexen 2 directory (example: C:\Hexen II\), and start the game with the command -game gameoftomes
-Download latest: [Version 1.1](http://zeliepa.net/misc/gameoftomes/gameoftomes_v1_1.zip)
+Download latest: [Version 1.1](http://zeliepa.net/misc/gameoftomes/gameoftomes_v1_2.zip)
