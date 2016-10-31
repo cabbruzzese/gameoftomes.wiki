@@ -1,6 +1,6 @@
 ![Game of Tomes](https://i0.wp.com/qexpo2016.com/wp-content/uploads/2016/07/throneswords.png?w=654&ssl=1)
 ### A modification for Hexen II  
-*Current Release 1.2*
+*Current Release 1.3*
 
 ## Description
 This mod started with a question? “What if I WANT to fight the monsters?”  
@@ -36,6 +36,11 @@ Below you’ll see a list of features. Anything marked in plain text is complete
 * Respawned monsters have higher chance of becoming buffed
 * Added whip sound
 * Added mana bonus when gaining levels depending on Int score (keeps int relevant at higher levels)
+* Additional crash fixes (door crash, angel respawn crash) (v1.3)
+* Fixed teleporting monster bugs (v1.3)
+* Updated targeting logic for Frost Touch and Ice Rod (v1.3)
+* Fixed force cube damage and spawn time. (Previously did about 15 damage and was pretty useless) (v1.3)
+* Updated leader monster buff logic and spawn types (v1.3)
 
 ### Paladin:
 * Advanced brawling attacks (charge, uppercut)
@@ -67,4 +72,4 @@ Below you’ll see a list of features. Anything marked in plain text is complete
  
 ## Installation
 To install, download the latest zip file, extract to your base hexen 2 directory (example: C:\Hexen II\), and start the game with the command -game gameoftomes
-Download latest: [Version 1.2](http://zeliepa.net/misc/gameoftomes/gameoftomes_v1_2.zip)
+Download latest: [Version 1.3](http://zeliepa.net/misc/gameoftomes/gameoftomes_v1_3.zip)
