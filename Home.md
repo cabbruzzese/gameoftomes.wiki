@@ -20,35 +20,47 @@ Below you’ll see a list of features.
 <li>Fill mana and health on new level</li>
 <li>Removed level caps</li>
 <li>Increased stats when leveling</li>
-<li>Respawning monsters (for level grinding)</li>
 </ul></details>
 
 <details> 
-  <summary> Improved XP System...</summary>
-  * Rewrote XP system!
-  * Needed XP is currently level * 1000
-  * XP meter resets with level to make it easier to track progress
+<summary> Improved XP System...</summary><ul>
+<li>Rewrote XP system!</li>
+<li>Needed XP is currently level * 1000</li>
+<li>XP meter resets with level to make it easier to track progress</li>
+<li>Respawning monsters (for level grinding)</li>
+<li>Monsters now spawn with a randomized monster buff types: Normal, Large, Spectre, Ghost, and Leader</li>
+<li>Buffed monsters give more XP and are more dangerous</li>
+<li>Respawned monsters have higher chance of becoming buffed</li>
+<li></li>
+<li></li>
 </details>
 
-* Damage based on player stats
-* Alt fire modes for weapons with new functionality!
-* Access to “tome” powers for some weapons without active tome
-* Mana cost balancing
-* Random item drop improvements (for restocking)
-* Various XP fixes and updates (v1.0)
-* Monster respawn fixes and updates (v1.0)
-* Force Cube and Precache crash fixes (v1.1)
-* Monsters now spawn with a randomized monster buff types! (v1.1)
-* Monster buff types are: Normal, Large, Spectre, Ghost, and Leader
-* Buffed monsters give more XP and are more dangerous
-* Respawned monsters have higher chance of becoming buffed
-* Added whip sound
-* Added mana bonus when gaining levels depending on Int score (keeps int relevant at higher levels)
-* Additional crash fixes (door crash, angel respawn crash) (v1.3)
-* Fixed teleporting monster bugs (v1.3)
-* Updated targeting logic for Frost Touch and Ice Rod (v1.3)
-* Fixed force cube damage and spawn time. (Previously did about 15 damage and was pretty useless) (v1.3)
-* Updated leader monster buff logic and spawn types (v1.3)
+<details> 
+<summary> Improved Combat System...</summary><ul>
+<li>Damage based on player stats</li>
+<li>Alt fire modes for weapons with new functionality</li>
+<li>Access to “tome” powers for some weapons without active tome (right click)</li>
+<li>Mana cost balancing</li>
+<li>Added mana bonus when gaining levels depending on Int score (keeps Int relevant at higher levels)</li>
+<li>Updated targeting logic for Frost Touch and Ice Rod (v1.3)</li>
+<li></li>
+<li></li>
+<li></li>
+</details>
+
+<details> 
+<summary> Misc Bug fixes and Balancing...</summary><ul>
+<li>Rewrote XP system!</li>
+<li>Needed XP is currently level * 1000</li>
+<li>XP meter resets with level to make it easier to track progress</li>
+<li>Respawning monsters (for level grinding)</li>
+<li>Monsters now spawn with a randomized monster buff types! (v1.1)</li>
+<li>Random item drop improvements (for restocking)</li>
+<li>Additional crash fixes (door crash, angel respawn crash) (v1.3)</li>
+<li>Fixed teleporting monster bugs (v1.3)</li>
+<li>Fixed force cube damage and spawn time. (Previously did about 15 damage and was pretty useless) (v1.3)</li>
+<li>Updated leader monster buff logic and spawn types (v1.3)</li>
+</details>
 
 ### Paladin:
 * Advanced brawling attacks (charge, uppercut)
