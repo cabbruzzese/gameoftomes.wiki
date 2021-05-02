@@ -78,4 +78,4 @@ To install, download the latest zip file, extract to your base hexen 2 directory
 ```-game gameoftomes```
 
 ### Download
-Download latest: [Version 1.3](http://zeliepa.net/misc/gameoftomes/gameoftomes_v1_3.zip)
+Download latest: [Version 1.4](https://github.com/cabbruzzese/gameoftomes/releases/tag/version1_4)
