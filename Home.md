@@ -15,18 +15,26 @@ Below you’ll see a list of features.
  
 ## Features
 ### General:
+<details> 
+<summary> Improved Leveling...</summary><ul>
+<li>Fill mana and health on new level</li>
+<li>Removed level caps</li>
+<li>Increased stats when leveling</li>
+<li>Respawning monsters (for level grinding)</li>
+</ul></details>
+
+<details> 
+  <summary> Improved XP System...</summary>
+  * Rewrote XP system!
+  * Needed XP is currently level * 1000
+  * XP meter resets with level to make it easier to track progress
+</details>
+
 * Damage based on player stats
-* Removed level caps
-* Increased stats when leveling
-* Fill mana and health on new level
 * Alt fire modes for weapons with new functionality!
 * Access to “tome” powers for some weapons without active tome
 * Mana cost balancing
-* Respawning monsters (for level grinding)
 * Random item drop improvements (for restocking)
-* Rewrote XP system!
-* Needed XP is currently level * 1000
-* XP meter resets with level to make it easier to track progress
 * Various XP fixes and updates (v1.0)
 * Monster respawn fixes and updates (v1.0)
 * Force Cube and Precache crash fixes (v1.1)
