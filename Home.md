@@ -1,6 +1,6 @@
 ![Game of Tomes](https://i0.wp.com/qexpo2016.com/wp-content/uploads/2016/07/throneswords.png?w=654&ssl=1)
 ### A modification for Hexen II  
-*Current Release 1.3*
+*Current Release 1.4*
 
 ## Description
 This mod started with a question? “What if I WANT to fight the monsters?”  
@@ -11,7 +11,7 @@ With that in mind, I started making the melee weapons more useful and added a fe
 
 Each feature of the mod stems from one of these fundamental questions. Hexen II got so close to what the original Quake wanted to be. Perhaps we can finish that work.
 
-Below you’ll see a list of features. Anything marked in plain text is completed and anything marked in gray is a work in progress.
+Below you’ll see a list of features.
  
 ## Features
 ### General:
@@ -47,10 +47,12 @@ Below you’ll see a list of features. Anything marked in plain text is complete
 * Vorpal Sword lightning attack without tome
 * Axe can be used as melee weapon
 * Flame attack with Purifier
+* Double Jump with Free Action skill (Level 3)
+* Slam Attack while double jumping (Level 3)
 
 ### Crusader:
 * Hammer throw without tome
-* Down attack attack for hammer when jumpig
+* Down attack attack for hammer when jumping
 * Ice mace drain health attack
 * Ice Mace animation improvements
 * Made holy strength a melee only ability
@@ -71,7 +73,9 @@ Below you’ll see a list of features. Anything marked in plain text is complete
 * Added whip sound
  
 ## Installation
-To install, download the latest zip file, extract to your base hexen 2 directory (example: C:\Hexen II\), and start the game with the command -game gameoftomes
+To install, download the latest zip file, extract to your base hexen 2 directory (example: C:\Hexen II\), and start the game with the command
+
+```-game gameoftomes```
 
 ### Download
 Download latest: [Version 1.3](http://zeliepa.net/misc/gameoftomes/gameoftomes_v1_3.zip)
