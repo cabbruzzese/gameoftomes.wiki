@@ -31,8 +31,6 @@ Below you’ll see a list of features.
 <li>Monsters now spawn with a randomized monster buff types: Normal, Large, Spectre, Ghost, and Leader</li>
 <li>Buffed monsters give more XP and are more dangerous</li>
 <li>Respawned monsters have higher chance of becoming buffed</li>
-<li></li>
-<li></li>
 </details>
 
 <details> 
@@ -43,9 +41,6 @@ Below you’ll see a list of features.
 <li>Mana cost balancing</li>
 <li>Added mana bonus when gaining levels depending on Int score (keeps Int relevant at higher levels)</li>
 <li>Updated targeting logic for Frost Touch and Ice Rod (v1.3)</li>
-<li></li>
-<li></li>
-<li></li>
 </details>
 
 <details> 
@@ -63,29 +58,60 @@ Below you’ll see a list of features.
 </details>
 
 ### Paladin:
-* Advanced brawling attacks (charge, uppercut)
-* Vorpal Sword lightning attack without tome
-* Axe can be used as melee weapon
-* Flame attack with Purifier
-* Double Jump with Free Action skill (Level 3)
-* Slam Attack while double jumping (Level 3)
+<details> 
+<summary> Paladin class improvements...</summary><ul>
+<li>Advanced brawling attacks (charge, uppercut)</li>
+<li>Vorpal Sword lightning attack without tome (Right click, requires 14 Int)</li>
+<li>Axe can be used as melee weapon</li>
+<li>Flame attack with Purifier</li>
+<li>Double Jump with Free Action skill (Level 3)</li>
+<li>Slam Attack while double jumping (Level 3)</li>
+</details>
 
 ### Crusader:
-* Hammer throw without tome
-* Down attack attack for hammer when jumping
-* Ice mace drain health attack
-* Ice Mace animation improvements
-* Made holy strength a melee only ability
+<details> 
+<summary> Crusader class improvements...</summary><ul>
+<li>Hammer throw without tome (Right click. Requires 14 Int)</li>
+<li>Down attack attack for hammer when jumping</li>
+<li>Ice mace drain health attack (Right click)</li>
+<li>Made holy strength a melee only ability</li>
+</details>
 
 ### Necromancer:
-* Sickle lightning attack (increases with level)
-* Homing magic missiles without tome
-* Added Shocking grasp spell
-* Replaced rapid fire bones with explosive bones.
-* Added summoning attack.
-* Balanced shocking grasp damage and size of cone
+<details> 
+<summary> Paladin class improvements...</summary><ul>
+<li>Sickle lightning attack (Right click. Increases with level)</li>
+<li>Homing magic missiles</li>
+<li>Added Shocking grasp spell (Magic missile right click.)</li>
+<li>Replaced rapid fire bones with explosive bones.</li>
+<li>Added reanimate dead spell. (Bone spell right click.)</li>
+</details>
 
 ### Assassin:
+<details> 
+<summary> Paladin class improvements...</summary><ul>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</details>
 * Whip attack (offhand for all weapons)
 * Charge up ethereal crossbow
 * Doesn’t take fall damage
