@@ -59,7 +59,7 @@ Below you’ll see a list of features.
 
 ### Paladin:
 <details> 
-<summary> Paladin class improvements...</summary><ul>
+<summary> Class improvements...</summary><ul>
 <li>Advanced brawling attacks (charge, uppercut)</li>
 <li>Vorpal Sword lightning attack without tome (Right click, requires 14 Int)</li>
 <li>Axe can be used as melee weapon</li>
@@ -70,7 +70,7 @@ Below you’ll see a list of features.
 
 ### Crusader:
 <details> 
-<summary> Crusader class improvements...</summary><ul>
+<summary> Class improvements...</summary><ul>
 <li>Hammer throw without tome (Right click. Requires 14 Int)</li>
 <li>Down attack attack for hammer when jumping</li>
 <li>Ice mace drain health attack (Right click)</li>
@@ -79,7 +79,7 @@ Below you’ll see a list of features.
 
 ### Necromancer:
 <details> 
-<summary> Paladin class improvements...</summary><ul>
+<summary> Class improvements...</summary><ul>
 <li>Sickle lightning attack (Right click. Increases with level)</li>
 <li>Homing magic missiles</li>
 <li>Added Shocking grasp spell (Magic missile right click.)</li>
@@ -89,34 +89,12 @@ Below you’ll see a list of features.
 
 ### Assassin:
 <details> 
-<summary> Paladin class improvements...</summary><ul>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<summary> Class improvements...</summary><ul>
+<li>Whip attack (Right click for all weapons)</li>
+<li>Charge up ethereal crossbow</li>
+<li>No fall damage fall damage</li>
+<li>Updated backstab logic to use dexterity stat</li>
 </details>
-* Whip attack (offhand for all weapons)
-* Charge up ethereal crossbow
-* Doesn’t take fall damage
-* Updated backstab logic to use dexterity stat
-* Added whip sound
  
 ## Installation
 To install, download the latest zip file, extract to your base hexen 2 directory (example: C:\Hexen II\), and start the game with the command
