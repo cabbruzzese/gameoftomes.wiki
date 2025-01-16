@@ -92,7 +92,7 @@ Below you’ll see a list of features.
 <summary> Class improvements...</summary><ul>
 <li>Whip attack (Right click for all weapons)</li>
 <li>Charge up ethereal crossbow</li>
-<li>No fall damage fall damage</li>
+<li>No fall damage</li>
 <li>Updated backstab logic to use dexterity stat</li>
 </details>
  
