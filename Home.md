@@ -72,7 +72,7 @@ Below you’ll see a list of features.
 <details> 
 <summary> Class improvements...</summary><ul>
 <li>Hammer throw without tome (Right click. Requires 14 Int)</li>
-<li>Down attack attack for hammer when jumping</li>
+<li>Down attack for hammer when jumping</li>
 <li>Ice mace drain health attack (Right click)</li>
 <li>Made holy strength a melee only ability</li>
 </details>
