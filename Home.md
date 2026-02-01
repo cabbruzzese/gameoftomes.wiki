@@ -111,12 +111,12 @@ The available gameplay flags are as follows.
 ### Disable Respawn
 Monster respawn is disabled by setting the bit flag to 1
 
-i.e. `glh2.exe -game got +temp1 1
+i.e. `glh2.exe -game got +temp1 1`
 
 ### Disable Randomized Monster Types
 Randomized Boss and Leader Monster Types is disabled by setting the bit flag to 2
 
-i.e. `glh2.exe -game got +temp1 2
+i.e. `glh2.exe -game got +temp1 2`
 
 ### Download
 Download latest: [Version 1.6](https://github.com/cabbruzzese/gameoftomes/releases/tag/version1_6)
