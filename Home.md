@@ -123,5 +123,5 @@ To disable everything set the flag to 3 to include both bit flags.
 
 i.e. `glh2.exe -game got +temp1 3`
 
-### Download
+# Download
 Download latest: [Version 1.6](https://github.com/cabbruzzese/gameoftomes/releases/tag/version1_6)
